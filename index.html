@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Uma surpresa de aniversário feita com carinho para a Layla."
+    />
+    <meta name="theme-color" content="#120e22" />
+    <title>Feliz aniversário, Layla! ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="sky-glow sky-glow--pink" aria-hidden="true"></div>
+    <div class="sky-glow sky-glow--blue" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Início">para a Layla <span>✦</span></a>
+      <span class="topbar-note">um pedacinho de carinho, feito pra você</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="birthday-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-star">✧</span> hoje é todo seu</p>
+          <h1 id="birthday-title">Feliz aniversário,<br /><span>Layla!</span></h1>
+          <p class="hero-message">
+            Que seu novo ciclo seja tão incrível quanto suas aventuras favoritas —
+            cheio de momentos especiais, boas surpresas e motivos pra sorrir.
+          </p>
+          <a class="wish-link" href="#recadinho">
+            Tem um recadinho pra você <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustração decorativa com estrelas e um bolo de aniversário">
+          <div class="orbit orbit--outer" aria-hidden="true"></div>
+          <div class="orbit orbit--inner" aria-hidden="true"></div>
+          <span class="orbit-star orbit-star--one" aria-hidden="true">✦</span>
+          <span class="orbit-star orbit-star--two" aria-hidden="true">✧</span>
+          <span class="orbit-star orbit-star--three" aria-hidden="true">✷</span>
+          <span class="orbit-star orbit-star--four" aria-hidden="true">·</span>
+          <div class="birthday-cake" aria-hidden="true">
+            <span class="candle"><span class="flame"></span></span>
+            <span class="cake-top"></span>
+            <span class="cake-body"><i></i><i></i><i></i></span>
+            <span class="cake-plate"></span>
+          </div>
+          <div class="art-caption"><span>✧</span> um dia brilhante pra você <span>✧</span></div>
+        </div>
+      </section>
+
+      <section class="favorites" aria-labelledby="favorites-title">
+        <div class="section-heading">
+          <p class="eyebrow">seu universo de aventuras</p>
+          <h2 id="favorites-title">Uma estrelinha de cada mundo</h2>
+          <p>Porque comemorar fica ainda melhor com seus favoritos por perto.</p>
+        </div>
+        <div class="character-grid">
+          <article class="character-card character-card--cyrene">
+            <span class="card-spark" aria-hidden="true">✧</span>
+            <span class="card-number">01</span>
+            <h3>Cyrene</h3>
+            <p>Honkai: Star Rail</p>
+            <span class="card-orb" aria-hidden="true">✦</span>
+          </article>
+          <article class="character-card character-card--baizhu">
+            <span class="card-spark" aria-hidden="true">❋</span>
+            <span class="card-number">02</span>
+            <h3>Baizhu</h3>
+            <p>Genshin Impact</p>
+            <span class="card-orb" aria-hidden="true">❈</span>
+          </article>
+          <article class="character-card character-card--seth">
+            <span class="card-spark" aria-hidden="true">✧</span>
+            <span class="card-number">03</span>
+            <h3>Seth</h3>
+            <p>Zenless Zone Zero</p>
+            <span class="card-orb" aria-hidden="true">◇</span>
+          </article>
+          <article class="character-card character-card--robin">
+            <span class="card-spark" aria-hidden="true">♫</span>
+            <span class="card-number">04</span>
+            <h3>Robin</h3>
+            <p>Honkai: Star Rail</p>
+            <span class="card-orb" aria-hidden="true">♪</span>
+          </article>
+          <article class="character-card character-card--elio">
+            <span class="card-spark" aria-hidden="true">✦</span>
+            <span class="card-number">05</span>
+            <h3>Elio</h3>
+            <p>Honkai: Star Rail</p>
+            <span class="card-orb" aria-hidden="true">⌁</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="note" id="recadinho" aria-labelledby="note-title">
+        <div class="note-card">
+          <span class="note-flower" aria-hidden="true">✿</span>
+          <p class="eyebrow">um recadinho especial</p>
+          <h2 id="note-title">Que nunca faltem motivos pra celebrar.</h2>
+          <p class="note-message">
+            Layla, espero que hoje você se sinta tão querida quanto merece.
+            Que venham novas histórias, risadas sinceras e muitas aventuras —
+            dentro e fora dos seus jogos. Feliz aniversário! 💜
+          </p>
+          <button class="celebrate-button" id="celebrate-button" type="button">
+            <span aria-hidden="true">✦</span> Mandar mais carinho
+          </button>
+          <p class="button-feedback" id="button-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Feito com carinho pra Layla</span>
+      <span aria-hidden="true">✦</span>
+      <span>que seu dia seja mágico</span>
+    </footer>
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  </body>
+</html>
